@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="home page.css">
+</head>
+<body>
+   
+    <nav id="navbar">
+        <div class="brand">
+            <div id="logo">
+                <img src="mini store2.png" alt="mini store">
+            </div>
+            <p>Mini store</p>
+        </div>
+
+    
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+            <a href="">Home</a> 
+            <a href="">Products</a> 
+            <a href="">Cart</a> 
+            <a href="">Register</a> 
+            <a href="">Login</a> 
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div id="hero-tag">new arrivals just droped</div>
+        <h1>Your favourite store,<br><span>now online</span></h1>
+        <p>Browse hundreds of products, add to cart, and checkout in seconds.<br><span>Fresh deals every week.</span></p>
+        <div class="btn-hero">
+            <button class="primary">Shop now</button>
+            <button class="sec">Browse categories</button>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">
+            <p class="head-sec">Featured products</p>
+            <div class="head-link">
+                <a href="">View all -></a>
+            </div>
+        </div>
+        <div class="inner-sec">
+            <div class="div-1">
+                <img src="headphones.jpg" alt="wireless headphones">
+                <div class="product-info">
+                    <div class="product-name">
+                        <h3>Wireless headphones</h3>
+                    </div>
+                    <div class="product-desc">
+                        <p>P9 Wireless Bluetooth Headphones With Mic Noise Cancelling Headsets.</p>
+                    </div>
+                    <footer class="product-footer">
+                        <div class="price">$15.99</div>
+                        <button>View</button>
+                    </footer>
+                </div>
+            </div>
+            <div class="div-2">
+                <img src="ipad.jpg" alt="latest ipad">
+                <div class="product-info">
+                    <div class="product-name">
+                        <h3>Apple iPads</h3>
+                    </div>
+                    <div class="product-desc">
+                        <p>Features the A16 chip and an 11-inch Liquid Retina display, starting at 128GB storage.</p>
+                    </div>
+                    <footer class="product-footer">
+                        <div class="price">$95.99</div>
+                        <button>View</button>
+                    </footer>
+                </div>
+            </div>
+            <div class="div-3">
+                <img src="hand bags.jpg" alt="elegant handbag for women">
+                <div class="product-info">
+                    <div class="product-name">
+                        <h3>Shoulder bags</h3>
+                    </div>
+                    <div class="product-desc">
+                        <p>Classic chocolate brown leather styles that go effortlessly from workday to weekend.</p>
+                    </div>
+                    <footer class="product-footer">
+                        <div class="price">$20.99</div>
+                        <button>View</button>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-1">
+            <div class="icon">
+                <img src="" alt="top quality">
+            </div>
+            <div class="feature-title">
+                <h4>Top quality</h4>
+            </div>
+            <div class="feature-desc">
+                <p>All products are handpicked and quality checked before listing</p>
+            </div>
+        </div>
+        <div class="feature-2">
+            <div class="icon">
+                <img src="" alt="secure checkout">
+            </div>
+            <div class="feature-title">
+                <h4>Secure checkout</h4>
+            </div>
+            <div class="feature-desc">
+                <p>Your cart and account info stored locally</p>
+            </div>
+        </div>
+        <div class="feature-3">
+            <div class="icon">
+                <img src="" alt="regular update">
+            </div>
+            <div class="feature-title">
+                <h4>Updated daily</h4>
+            </div>
+            <div class="feature-desc">
+                <p>New products added regularly by our admin team</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="logo-footer">
+            <h4>MiniStore</h4>
+        </div>
+        <div class="footer-links">
+            <span>Products</span>
+            <span>Login</span>
+            <span>Register</span>
+        </div>
+        <p>2026 Ministore all rights reserved</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            navLinks.classList.toggle('open');
+        });
+
+        // Close menu when a link is clicked
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('open');
+                navLinks.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
